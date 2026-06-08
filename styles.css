@@ -149,3 +149,19 @@ footer {
     align-items: center;
     padding: 10px 10px;
 }
+
+@media (max-width: 768px) {
+    body {
+        padding: 0 15px;
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        margin: 0 -15px;
+    }
+    
+    footer {
+        margin: 30px -15px 0px -15px;
+    }
+
+}
