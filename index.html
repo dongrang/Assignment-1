@@ -7,11 +7,107 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Assignment 1</title>
 
+        <link rel="stylesheet" href="styles.css">
         
     </head>
 
+    
     <body>
-        
+            <header>
+                <img src="gojo.jpeg" alt="gojo" class="gojo-img">
+            </header>
+
+            <nav>
+                <h1>Navigation</h1>
+                <ul class="nav">
+                    <li><a href="#aboutme">About Me</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <main id="aboutme">
+                <h1>About me</h1>
+                <p>My name is Patrick Bateman. I’m 27 years old. I believe in taking care of myself, and a balanced diet and a rigorous exercise routine. In the morning, if my face is a little puffy, I’ll put on an ice pack while doing my stomach crunches. I can do a thousand now. After I remove the ice pack I use a deep pore cleanser lotion. In the shower I use a water activated gel cleanser, then a honey almond body scrub, and on the face an exfoliating gel scrub. Then I apply an herb-mint facial masque which I leave on for 10 minutes while I prepare the rest of my routine. I always use an after shave lotion with little or no alcohol, because alcohol dries your face out and makes you look older. Then moisturizer, then an anti-aging eye balm followed by a final moisturizing protective lotion. There is an idea of a Patrick Bateman. Some kind of abstraction. But there is no real me. Only an entity. Something illusory. And though I can hide my cold gaze, and you can shake my hand and feel flesh gripping yours, 
+                    and maybe you can even sense our lifestyles are probably comparable, I simply am not there.</p>            
+            </main>
+
+            <div id="projects">
+
+                <h2>Projects</h2>
+                <section>
+                    <button class="proj">NeoVim</button>
+                    <button class="proj">dwm</button>
+                    <button class="proj">st</button>
+                    <button class="proj">hyprland</button>
+                    <button class="proj">Custom Game Engine</button>
+                </section>
+                
+            </div>
+
+            <section id="languages">
+
+                <h2>Languages/Frameworks</h2>
+                <section>
+                    <div class="item">HTML</div>
+                    <div class="item">c++</div>
+                    <div class="item">MIPS</div>
+                    <div class="item">Python</div>
+                    <div class="item">JavaScript</div>
+                    <div class="item">react</div>
+                    <div class="item">COBOL</div>
+                    <div class="item">typescript</div>
+                    <div class="item">JavaScript</div>
+                    <div class="item">HolyC</div>
+                    <div class="item">x86</div>
+                    <div class="item">RISC-V</div>
+                    <div class="item">Rust</div>
+                </section>
+            </section>
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <div class="contact-inner">
+
+                <form>
+                    <div class="form-group">
+                        <label for="name">Full name:</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="text" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="mes">Message:</label>
+                        <textarea id="mes" name="mes" rows="10" cols="35"></textarea>
+                    </div>
+                    <div>
+                        <input type="submit" value="Submit">
+                    </div>  
+                </form>
+
+                    <div class="contact-info">
+                    <span>Contact</span>
+                    <span>andrewzeng1020@gmail.com</span>
+                    </div>
+                    
+                </div>
+            </section>
+
+            <footer>
+                <section class="footer-inner">
+                    <div>©2026 Andrew Zeng</div>
+                    <div class="footer-buttons">   
+                        <button class="footer-button">about</button>
+                        <button class="footer-button">learn</button>
+                        <button class="footer-button">portfolio</button>
+                        <button class="footer-button">blog</button>
+                        <button class="footer-button">contact</button>
+                    </div>     
+                </section>
+            </footer>
+
     </body>
 
 </html>
